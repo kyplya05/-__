@@ -1,0 +1,215 @@
+
+/*HTML: <body> - основной фон страницы и цвет текста*/
+body {
+    background-color: #6d2c46;
+    font-family: 'Courier New', Courier, monospace; 
+    color: #f0e6d6; 
+}
+
+/*HTML: <h1> - основной заголовок страницы в шапке*/
+h1 {
+    text-align: center; 
+    color: #ffffff; 
+}
+
+/*HTML: <h2> - заголовки секций ("Портфолио как clean code", "Мои лучшие работы")*/
+h2 {
+    color: #ffd8b4; 
+    text-align: center; 
+    margin-bottom: 30px; /*Отступ снизу 30px для отделения от контента*/
+}
+
+/*HTML: <em> - выделенный курсивом текст в любом месте*/
+em {
+    color: #ff9966; 
+}
+
+/*HTML: <nav> - меню*/
+nav ul {
+    list-style-type: none; /*Убираю маркеры у списка*/
+    padding: 0; /*Убираю внутренние отступы*/
+    text-align: center; 
+}
+
+nav ul li {
+    display: inline-block; /* Элементы меню в строку*/
+    margin: 0 15px; /*Отступы слева и справа по 15px*/
+}
+
+/* HTML: <nav><ul><li><a> - ссылки меню*/
+nav ul li a {
+    color: #f5e9d9; 
+    text-decoration: none; /* Убираю подчеркивание*/
+    font-weight: bold; /*Жирный шрифт */
+}
+
+/*HTML: <nav><ul><li><a:hover> - состояние при наведении на меню*/
+nav ul li a:hover {
+    color: #ffffff;
+    text-decoration: underline; /*Подчеркивание при наведении*/
+}
+
+/*HTML: <img> - аватарка*/
+img {
+    border-radius: 50%; /* Делаю изображение круглым */
+    border: 5px solid #ffd8b4;
+}
+
+/*HTML: <p class="slogan"> - слоган*/
+.slogan {
+    text-align: center; 
+    color: #e8c3a2; 
+    font-style: italic; /*Курсивное начертание*/
+    margin: 30px 0 20px; /*Отступы: сверху 30px, справа/слева 0, снизу 20px*/
+}
+
+/*HTML: <hr class="line_1"> - линия под слоганом*/
+.line_1 {
+    border: none; /*Убираю стандартную границу*/
+    height: 1px; /*Толщина линии 1px*/
+    background-color: #ffd8b4;
+    width: 50%; /*Ширина 50% от родительского элемента*/
+    margin: 20px auto; /*Отступы: сверху/снизу 20px, автоматическое центрирование по горизонтали*/
+}
+
+/*HTML: <hr class="line_2"> - линия под меню*/
+.line_2 {
+    border: none; /*Убираю стандартную границу */
+    height: 1px; /*Толщина линии 1px*/
+    background-color: #ffd8b4;
+    width: 80%; /*Ширина 80% от родительского элемента*/
+    margin: 20px auto; /*Отступы: сверху/снизу 20px, автоматическое центрирование*/
+}
+
+/*HTML: <section class="block_1"> - "Портфолио как clean code"*/
+.block_1 {
+    margin: 0 auto; /*Автоматические отступы по бокам = центрирование блока*/
+    width: 69%; /*Ширина 69%*/
+    text-align: center;
+    padding: 40px 0; /*Отступы сверху и снизу 40px*/
+}
+
+/*HTML: <section class="works-section"> - "Мои лучшие работы"*/
+.works-section {
+    margin: 0 auto; /*Автоматические отступы по бокам для центрирования*/
+    width: 38%; /*Ширина 38%*/
+    text-align: center; 
+    padding: 5px 0; /*Отступ от блока "Профиль как clean code" 5px*/
+}
+
+/*HTML: <ul class="works-list"> - список работ*/
+.works-list {
+    list-style-type: disc; /*Маркеры в виде точек*/
+    text-align: left; 
+    margin: 40px auto; /*Отступы сверху и снизу 40px, центрирование*/
+    padding-left: 20px; /*Отступ слева для маркеров*/
+    max-width: 600px; /*Максимальная ширина для удобства чтения*/
+}
+
+/*HTML: <li> - каждый пункт списка работ*/
+.works-list li {
+    color: #e8c3a2; 
+    margin-bottom: 15px; /*Отступ снизу между пунктами*/
+    line-height: 1.6; /* Межстрочный интервал для лучшей читаемости*/
+}
+
+/*HTML: <div class="main-buttons"> - кнопка "Посмотреть мои работы"*/
+.main-buttons {
+    text-align: center;
+    margin: 20px 0; /*Отступы сверху и снизу 30px*/
+}
+
+
+/*HTML: <a class="button"> - все кнопки на странице сайте (класс button)*/
+.button {
+    display: inline-block; /*Блочно-строчный элемент для контроля отступов*/
+    background-color: #ff9966; 
+    color: #6d2c46; 
+    padding: 12px 24px; /*Внутренние отступы: 12px сверху/снизу, 24px слева/справа*/
+    margin: 5px; /*Внешние отступы 5px*/
+    text-decoration: none; /*Убираю подчеркивание*/
+    font-weight: bold; /*Жирный шрифт*/
+    border-radius: 5px; /*Закругленные углы радиусом 5px*/
+}
+
+/* HTML: <a class="button:hover"> - Эффект при наведении на 2 кнопки*/
+.button:hover {
+    background-color: #ffd8b4; 
+    color: #6d2c46; 
+}
+
+/*HTML: <footer> - нижний колонтитул*/
+footer {
+    text-align: center;
+    padding: 30px 20px; /*Внутренние отступы: 30px сверху/снизу, 20px слева/справа*/
+    background-color: rgba(0, 0, 0, 0.2); /*Цвет фона: черный с прозрачностью 20%*/
+    margin-top: 50px; /*Внешний отступ сверху: 50px для отделения от основного контента*/
+    color: #e8c3a2;
+}
+
+/*HTML: <p class="copyright"> - авторские права (нижний колонтитул)*/
+.copyright {
+    margin: 20px 0; /*Внешние отступы: 20px сверху и снизу, 0 слева и справа*/
+    font-size: 0.9em; /*Размер шрифта: 90% от размера шрифта родительского элемента*/
+    color: #ffd8b4;
+}
+
+/*HTML: <nav class="footer-nav"> - навигация в футере */
+.footer-nav ul {
+    list-style-type: none; /*Убираю маркеры (точки, цифры) у элементов списка*/
+    padding: 0; /* Убираю внутренние отступы списка*/
+    margin: 20px 0; /*Внешние отступы: 20px сверху и снизу, 0 слева и справа*/
+}
+
+.footer-nav ul li {
+    display: inline-block; /*Отображаю элементы списка в строку (горизонтальное меню)*/
+    margin: 0 10px; /*Внешние отступы: 0 сверху/снизу, 10px слева/справа между пунктами*/
+}
+
+.footer-nav ul li a {
+    color: #f5e9d9;
+    text-decoration: none; /*Убираю подчеркивание у ссылок (по умолчанию ссылки подчеркнуты)*/
+    font-size: 0.9em; /*Размер шрифта: 90% от размера шрифта родительского элемента*/
+}
+
+.footer-nav ul li a:hover {
+    text-decoration: underline; /*Добавляю подчеркивание при наведении курсора*/
+    color: #ffffff;
+}
+
+/*HTML: <div class="social_links"> - ссылки на соц сети (нижний колонтитул)*/
+.social_links {
+    margin: 20px 0; /*Внешние отступы: 20px сверху и снизу, 0 слева и справа*/
+}
+
+.social_links a {
+    color: #ff9966;
+    text-decoration: none; /*Убираю подчеркивание у ссылок */
+    font-weight: bold; /*Делаю текст ссылок жирным*/
+    margin: 0 10px;  /*Внешние отступы: 0 сверху/снизу, 10px слева/справа между ссылками*/
+}
+
+.social_links a:hover {
+    text-decoration: underline; /*Добавляю подчеркивание при наведении*/
+    color: #ffd8b4;
+}
+
+/* Кнопка "Назад в начало" */
+/* HTML: <div class="back-to-top"> - Кнопка "Назад в начало" (нижний колонтитул)*/
+.back-to-top {
+    margin-top: 20px; /*Внешний отступ сверху: 20px для отделения от предыдущих элементов*/
+}
+
+.back-to-top a {
+    display: inline-block; /*Отображаю ссылку как строчно-блочный элемент*/
+    padding: 10px 20px; /*Внутренние отступы: 10px сверху/снизу, 20px слева/справа*/
+    background-color: #ff9966; /*Цвет фона кнопки: оранжево-розовый*/
+    color: #6d2c46;  /*Цвет текста: темно-бордовый*/
+    text-decoration: none;  /*Убираю стандартное подчеркивание ссылки*/
+    border-radius: 5px;  /*Закругляю углы кнопки на 5 пикселей*/
+    font-weight: bold; /*Делаю текст жирным*/
+}
+
+.back-to-top a:hover {
+    background-color: #ffd8b4; /*Изменяю цвет фона кнопки на светло-оранжевый при наведении*/
+}

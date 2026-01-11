@@ -1,0 +1,358 @@
+/* 
+  Файл: style_projects.css
+  Стили для страницы проектов (projects.html)
+  Выравнивание по левому краю
+*/
+
+/* 
+  === ОБЩИЕ СТИЛИ ДЛЯ ВСЕЙ СТРАНИЦЫ ===
+  Стили для тега <body> - задают фон, шрифт и цвет текста для всей страницы
+  Соответствует тегу <body id="top"> в projects.html
+*/
+body {
+    background-color: #6d2c46;
+    font-family: 'Courier New', Courier, monospace; 
+    color: #f0e6d6; 
+}
+
+/* 
+  === СТИЛИ ДЛЯ ШАПКИ САЙТА ===
+  Заголовок h1 - стили для основного заголовка страницы
+  Соответствует двум тегам <h1> в <header> в projects.html
+*/
+h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+/* 
+  Заголовок h2 - стили для заголовка "Мои проекты"
+  Соответствует <h2> в <main class="projects-main"> в projects.html
+*/
+h2 {
+    color: #ffd8b4;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* 
+  Стили для курсива <em> в слогане
+  Соответствует тегу <em> в <p class="slogan"> в projects.html
+*/
+em {
+    color: #ff9966;
+}
+
+/* 
+  === СТИЛИ ДЛЯ НАВИГАЦИОННОГО МЕНЮ ===
+  Контейнер меню - убирает маркеры списка и выравнивает по центру
+  Соответствует <nav> и <ul> в <header> в projects.html
+*/
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+/* 
+  Элементы меню - отображаются в строку с отступами
+  Соответствует <li> внутри <nav> в projects.html
+*/
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+/* 
+  Ссылки в меню - цвет и оформление
+  Соответствует <a> внутри <li> в основном меню в projects.html
+*/
+nav ul li a {
+    color: #f5e9d9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 
+  Эффект при наведении на ссылки меню
+*/
+nav ul li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* 
+  Стили для аватарки - круглая рамка
+  Соответствует <img src="images/аватарка.jpg"> в projects.html
+*/
+img {
+    border-radius: 50%;
+    border: 5px solid #ffd8b4;
+}
+
+/* 
+  Стили для слогана под именем
+  Соответствует <p class="slogan"> в <header> в projects.html
+*/
+.slogan {
+    text-align: center;
+    color: #e8c3a2;
+    font-style: italic;
+    margin: 30px 0 20px;
+}
+
+/* 
+  Первая горизонтальная линия под слоганом
+  Соответствует <hr class="line_1"> в projects.html
+*/
+.line_1 {
+    border: none;
+    height: 1px;
+    background-color: #ffd8b4;
+    width: 50%;
+    margin: 20px auto;
+}
+
+/* 
+  Вторая горизонтальная линия под меню
+  Соответствует <hr class="line_2"> в projects.html
+*/
+.line_2 {
+    border: none;
+    height: 1px;
+    background-color: #ffd8b4;
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* 
+  === СТИЛИ ДЛЯ ОСНОВНОГО КОНТЕНТА С ПРОЕКТАМИ ===
+  Основной контейнер для проектов
+  Соответствует <main class="projects-main"> в projects.html
+*/
+.projects-main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* 
+  Вступительный текст под заголовком "Мои проекты"
+  Соответствует <p class="projects-intro"> в projects.html
+*/
+.projects-intro {
+    text-align: center;
+    color: #e8c3a2;
+    margin-bottom: 50px;
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+/* 
+  Контейнер для всех карточек проектов
+  Соответствует <div class="projects-container"> в projects.html
+*/
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/* 
+  === СТИЛИ ДЛЯ КАРТОЧЕК ПРОЕКТОВ ===
+  Карточка отдельного проекта
+  Соответствует <div class="project-card"> для каждого проекта в projects.html
+*/
+.project-card {
+    margin-bottom: 40px;
+}
+
+/* 
+  Заголовок внутри карточки проекта (например, "1. Культурная география...")
+  Соответствует <h3> внутри <div class="project-card"> в projects.html
+  ВЫРАВНИВАНИЕ ПО ЛЕВОМУ КРАЮ
+*/
+.project-card h3 {
+    color: #ffd8b4;
+    text-align: left;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* 
+  Контейнер с описанием проекта (проблема и решение)
+  Соответствует <div class="project-description"> в каждой карточке проекта
+  ВЫРАВНИВАНИЕ ПО ЛЕВОМУ КРАЮ
+*/
+.project-description {
+    text-align: left;
+    line-height: 1.7;
+    margin: 25px 0;
+}
+
+/* 
+  Абзацы внутри описания проекта
+  Соответствует <p> внутри <div class="project-description">
+*/
+.project-description p {
+    margin-bottom: 20px;
+}
+
+/* 
+  Жирный текст внутри описания (слова "Проблема:" и "Решение:")
+  Соответствует <strong> внутри <p> в описании проекта
+*/
+.project-description strong {
+    color: #ffd8b4;
+}
+
+/* 
+  === СТИЛИ ДЛЯ КНОПОК ПРОЕКТОВ ===
+  Контейнер для кнопки GitHub (первый проект)
+  Соответствует <div class="github-button"> в первой карточке проекта
+*/
+.github-button, .pdf-button, .ppt-button {
+    text-align: left;
+    margin-top: 20px;
+}
+
+/* 
+  Общие стили для всех кнопок проектов
+  Соответствует <a class="button"> в каждой карточке проекта
+*/
+.github-button .button, .pdf-button .button, .ppt-button .button {
+    display: inline-block;
+    background-color: #ff9966;
+    color: #6d2c46;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 2px solid #ff9966;
+    transition: all 0.3s ease;
+}
+
+/* 
+  Эффект при наведении на кнопки проектов
+*/
+.github-button .button:hover, .pdf-button .button:hover, .ppt-button .button:hover {
+    background-color: #ffd8b4;
+    color: #6d2c46;
+    border-color: #ffd8b4;
+}
+
+/* 
+  === СТИЛИ ДЛЯ ПОДВАЛА (FOOTER) ===
+  Основной блок подвала
+  Соответствует <footer> в projects.html
+*/
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+    margin-top: 50px;
+    color: #e8c3a2;
+}
+
+/* 
+  Текст с копирайтом
+  Соответствует <p class="copyright"> в <footer> в projects.html
+*/
+.copyright {
+    margin: 20px 0;
+    font-size: 0.9em;
+    color: #ffd8b4;
+}
+
+/* 
+  Навигационное меню в подвале
+  Соответствует <nav class="footer-nav"> в <footer> в projects.html
+*/
+.footer-nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+/* 
+  Элементы меню в подвале
+  Соответствует <li> внутри <nav class="footer-nav"> в projects.html
+*/
+.footer-nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+/* 
+  Ссылки в меню подвала
+  Соответствует <a> внутри <li> в подвале в projects.html
+*/
+.footer-nav ul li a {
+    color: #f5e9d9;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+/* 
+  Эффект при наведении на ссылки в подвале
+*/
+.footer-nav ul li a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+/* 
+  Блок с социальными сетями
+  Соответствует <div class="social_links"> в <footer> в projects.html
+*/
+.social_links {
+    margin: 20px 0;
+}
+
+/* 
+  Ссылки на социальные сети
+  Соответствует <a> внутри <div class="social_links"> в projects.html
+*/
+.social_links a {
+    color: #ff9966;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+/* 
+  Эффект при наведении на ссылки социальных сетей
+*/
+.social_links a:hover {
+    text-decoration: underline;
+    color: #ffd8b4;
+}
+
+/* 
+  Кнопка "Назад в начало"
+  Соответствует <div class="back-to-top"> в <footer> в projects.html
+*/
+.back-to-top {
+    margin-top: 20px;
+}
+
+/* 
+  Ссылка "Наверх" в подвале
+  Соответствует <a href="#top"> внутри <div class="back-to-top"> в projects.html
+*/
+.back-to-top a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff9966;
+    color: #6d2c46;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* 
+  Эффект при наведении на кнопку "Наверх"
+*/
+.back-to-top a:hover {
+    background-color: #ffd8b4;
+}

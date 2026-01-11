@@ -1,0 +1,394 @@
+/* ОФОРМЛЕНИЕ JOURNEY.HTML */
+
+/* Настройка шрифта, цвета фона и основного текста */
+body {
+    background-color: #6d2c46; /* Темно-бордовый цвет фона всей страницы */
+    font-family: 'Courier New', Courier, monospace; /* Моноширинный шрифт, похожий на машинопись */
+    color: #f0e6d6; /* Светлый кремовый цвет для всего текста */
+}
+
+/* Создание рамки для фото */
+/* HTML: <img> - все изображения (включая аватарку) */
+img {
+    border-radius: 50%; /* Делаем изображение круглым */
+    border: 5px solid #ffd8b4; /* Оранжевая рамка толщиной 5px */
+}
+
+/* Заголовки */
+h1, h2, h3 {
+    color: #ffd8b4; /* Персиковый цвет для всех заголовков */
+    text-align: center; /* Выравнивание по центру */
+}
+
+h1 {
+    color: #ffffff; /* Белый цвет для самого главного заголовка */
+    margin-top: 20px; /* Отступ сверху 20 пикселей */
+}
+
+h2 {
+    margin-bottom: 30px; /* Отступ снизу 30 пикселей */
+    color: #ffd8b4; /* Персиковый цвет */
+}
+
+h3 {
+    color: #e8c3a2; /* Светло-персиковый цвет для заголовков третьего уровня */
+    margin: 20px 0 15px; /* Отступ сверху 20px, снизу 15px */
+}
+
+/* Курсив */
+em {
+    color: #ff9966; /* Оранжевый цвет для курсивного текста */
+}
+
+/* Навигация */
+nav ul {
+    list-style-type: none; /* Убираем маркеры (точки) у списка */
+    padding: 0; /* Убираем внутренние отступы */
+    text-align: center; /* Выравниваем меню по центру */
+}
+
+nav ul li {
+    display: inline-block; /* Элементы меню в одну строку */
+    margin: 0 15px; /* Отступы слева и справа по 15px */
+}
+
+nav ul li a {
+    color: #f5e9d9; /* Светлый цвет для ссылок */
+    text-decoration: none; /* Без подчеркивания */
+    font-weight: bold; /* Жирный текст */
+}
+
+nav ul li a:hover {
+    color: #ffffff; /* Белый цвет при наведении */
+    text-decoration: underline; /* Подчеркивание при наведении */
+}
+
+/* Изображения */
+img {
+    display: block; /* Блочный элемент */
+    margin: 0 auto; /* Центрирование по горизонтали */
+}
+
+/* Слоган */
+.slogan {
+    text-align: center; /* Выравнивание по центру */
+    color: #e8c3a2; /* Светло-персиковый цвет */
+    font-style: italic; /* Курсив */
+    margin: 30px 0 20px; /* Отступ сверху 30px, снизу 20px */
+}
+
+/* Разделительные линии */
+.line_1, .line_2 {
+    border: none; /* Убираем стандартную границу */
+    height: 1px; /* Высота линии 1 пиксель */
+    background-color: #ffd8b4; /* Персиковый цвет линии */
+    margin: 20px auto; /* Отступ сверху и снизу 20px, центрирование */
+}
+
+.line_1 {
+    width: 50%; /* Ширина 50% от родителя */
+}
+
+.line_2 {
+    width: 80%; /* Ширина 80% от родителя */
+}
+
+/* Основные секции */
+section {
+    max-width: 800px; /* Максимальная ширина секции */
+    margin: 0 auto; /* Центрирование секции */
+    padding: 40px 20px; /* Внутренние отступы */
+    text-align: center; /* Выравнивание содержимого по центру */
+}
+
+/* Временная шкала */
+.timeline-section {
+    padding: 40px 0; /* Отступы сверху и снизу */
+}
+
+.timeline-title {
+    margin-bottom: 50px; /* Отступ снизу для заголовка */
+}
+
+.timeline {
+    position: relative; /* Относительное позиционирование */
+    margin: 50px auto; /* Отступы сверху и снизу 50px, центрирование */
+    max-width: 700px; /* Максимальная ширина */
+}
+
+/* Вертикальная линия шкалы */
+.timeline::before {
+    content: ''; /* Создание псевдоэлемента */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 50%; /* Позиция по центру */
+    top: 0; /* Начинается сверху */
+    bottom: 0; /* Заканчивается внизу */
+    width: 3px; /* Ширина линии 3px */
+    background-color: #ffd8b4; /* Персиковый цвет */
+    transform: translateX(-50%); /* Точное центрирование */
+}
+
+/* Каждый пункт временной шкалы */
+.timeline-item {
+    position: relative; /* Относительное позиционирование */
+    margin-bottom: 60px; /* Отступ снизу между пунктами */
+    width: 100%; /* Полная ширина */
+}
+
+/* Год на временной шкале */
+.timeline-year {
+    position: absolute; /* Абсолютное позиционирование */
+    left: 50%; /* По центру родителя */
+    top: 0; /* Вверху */
+    transform: translateX(-50%); /* Точное центрирование */
+    background-color: #ff9966; /* Оранжевый фон */
+    color: #6d2c46; /* Темно-бордовый текст */
+    padding: 8px 20px; /* Внутренние отступы */
+    font-weight: bold; /* Жирный текст */
+    z-index: 1; /* Поверх других элементов */
+    white-space: nowrap; /* Без переноса текста */
+}
+
+/* Контейнер для содержимого пункта */
+.timeline-content {
+    background-color: rgba(255, 255, 255, 0.05); /* Полупрозрачный белый фон */
+    padding: 25px; /* Внутренние отступы */
+    width: 45%; /* Ширина 45% */
+    box-sizing: border-box; /* Учет padding в ширине */
+}
+
+/* Нечетные пункты (1, 3, 5...) - слева */
+.timeline-item:nth-child(odd) .timeline-content {
+    margin-left: 0; /* Без отступа слева */
+    margin-right: auto; /* Автоматический отступ справа - сдвигает влево */
+}
+
+/* Четные пункты (2, 4, 6...) - справа */
+.timeline-item:nth-child(even) .timeline-content {
+    margin-left: auto; /* Автоматический отступ слева - сдвигает вправо */
+    margin-right: 0; /* Без отступа справа */
+}
+
+.timeline-subtitle {
+    color: #e8c3a2; /* Светло-персиковый цвет подзаголовка */
+    font-style: italic; /* Курсив */
+    margin: 10px 0 20px; /* Отступ сверху 10px, снизу 20px */
+}
+
+/* Список в пункте временной шкалы */
+.timeline-list {
+    list-style-type: disc; /* Точки как маркеры списка */
+    text-align: left; /* Выравнивание по левому краю */
+    padding-left: 20px; /* Отступ слева для маркеров */
+    color: #f0e6d6; /* Светлый кремовый цвет текста */
+}
+
+.timeline-list li {
+    margin-bottom: 10px; /* Отступ снизу между элементами списка */
+    line-height: 1.5; /* Высота строки */
+}
+
+/* Цели в пунктах */
+.timeline-goals {
+    color: #ff9966; /* Оранжевый цвет */
+    font-weight: bold; /* Жирный текст */
+    margin: 15px 0; /* Отступ сверху и снизу */
+}
+
+/* Блоки с текстом */
+.intro, .education, .certificates, .specialization, .philosophy {
+    text-align: left; /* Выравнивание по левому краю */
+    line-height: 1.7; /* Высота строки */
+    margin: 0 auto; /* Центрирование блока */
+    max-width: 700px; /* Максимальная ширина */
+}
+
+/* Выделенный блок */
+.highlight {
+    background-color: rgba(255, 153, 102, 0.1); /* Полупрозрачный оранжевый фон */
+    padding: 20px; /* Внутренние отступы */
+    margin: 30px 0; /* Отступ сверху и снизу */
+    color: #ffd8b4; /* Персиковый цвет текста */
+}
+
+/* Образование */
+.education-item {
+    background-color: rgba(255, 255, 255, 0.05); /* Полупрозрачный белый фон */
+    padding: 25px; /* Внутренние отступы */
+    margin: 30px 0; /* Отступ сверху и снизу */
+}
+
+.education-subtitle {
+    color: #ff9966; /* Оранжевый цвет */
+    font-size: 1.1em; /* Размер шрифта на 10% больше */
+    margin: 10px 0 20px; /* Отступ сверху 10px, снизу 20px */
+}
+
+.education-details {
+    margin: 25px 0; /* Отступ сверху и снизу */
+    padding: 20px; /* Внутренние отступы */
+    background-color: rgba(0, 0, 0, 0.1); /* Полупрозрачный темный фон */
+}
+
+.education-details p {
+    margin: 10px 0; /* Отступ сверху и снизу у параграфов */
+}
+
+/* Достижения */
+.achievements {
+    margin-top: 25px; /* Отступ сверху */
+    padding-top: 20px; /* Внутренний отступ сверху */
+}
+
+.achievements h4 {
+    color: #ffd8b4; /* Персиковый цвет заголовка */
+    text-align: left; /* Выравнивание по левому краю */
+    margin-bottom: 15px; /* Отступ снизу */
+}
+
+.achievements ul {
+    list-style-type: disc; /* Точки как маркеры списка */
+    padding-left: 20px; /* Отступ слева для маркеров */
+    color: #f0e6d6; /* Светлый кремовый цвет текста */
+}
+
+.achievements li {
+    margin-bottom: 10px; /* Отступ снизу между элементами списка */
+    line-height: 1.5; /* Высота строки */
+}
+
+/* Сертификаты */
+.cert-list {
+    list-style-type: none; /* Без маркеров у списка */
+    padding: 0; /* Без внутренних отступов */
+    text-align: left; /* Выравнивание по левому краю */
+    max-width: 600px; /* Максимальная ширина */
+    margin: 0 auto; /* Центрирование списка */
+}
+
+.cert-list li {
+    background-color: rgba(255, 255, 255, 0.05); /* Полупрозрачный белый фон */
+    margin: 15px 0; /* Отступ сверху и снизу */
+    padding: 15px 20px; /* Внутренние отступы */
+}
+
+.cert-list strong {
+    color: #ffd8b4; /* Персиковый цвет для жирного текста */
+}
+
+/* Специализация */
+.specialization-list {
+    list-style-type: disc; /* Точки как маркеры списка */
+    padding-left: 20px; /* Отступ слева для маркеров */
+    text-align: left; /* Выравнивание по левому краю */
+    max-width: 700px; /* Максимальная ширина */
+    margin: 30px auto; /* Отступ сверху и снизу, центрирование */
+    color: #f0e6d6; /* Светлый кремовый цвет текста */
+}
+
+.specialization-list li {
+    margin-bottom: 15px; /* Отступ снизу между элементами списка */
+    line-height: 1.6; /* Высота строки */
+}
+
+/* Философия */
+.philosophy-quote {
+    background-color: rgba(255, 216, 180, 0.1); /* Полупрозрачный персиковый фон */
+    padding: 30px; /* Внутренние отступы */
+    margin: 40px 0; /* Отступ сверху и снизу */
+    font-style: italic; /* Курсив */
+    text-align: left; /* Выравнивание по левому краю */
+}
+
+.philosophy-quote p {
+    margin: 0; /* Без отступов у параграфов */
+    line-height: 1.7; /* Высота строки */
+    color: #f0e6d6; /* Светлый кремовый цвет текста */
+}
+
+.conclusion {
+    background-color: rgba(255, 153, 102, 0.1); /* Полупрозрачный оранжевый фон */
+    padding: 20px; /* Внутренние отступы */
+    margin: 30px 0; /* Отступ сверху и снизу */
+    color: #ffd8b4; /* Персиковый цвет текста */
+    font-size: 1.1em; /* Размер шрифта на 10% больше */
+    text-align: left; /* Выравнивание по левому краю */
+}
+
+.journey-continues {
+    text-align: center; /* Выравнивание по центру */
+    font-size: 1.2em; /* Размер шрифта на 20% больше */
+    color: #ff9966; /* Оранжевый цвет */
+    margin-top: 40px; /* Отступ сверху */
+    font-weight: bold; /* Жирный текст */
+}
+
+/* Футер (подвал страницы) */
+footer {
+    text-align: center; /* Выравнивание по центру */
+    padding: 30px 20px; /* Внутренние отступы */
+    background-color: rgba(0, 0, 0, 0.2); /* Полупрозрачный темный фон */
+    margin-top: 50px; /* Отступ сверху */
+    color: #e8c3a2; /* Светло-персиковый цвет текста */
+}
+
+.copyright {
+    margin: 20px 0; /* Отступ сверху и снизу */
+    font-size: 0.9em; /* Размер шрифта на 10% меньше */
+    color: #ffd8b4; /* Персиковый цвет текста */
+}
+
+.footer-nav ul {
+    list-style-type: none; /* Без маркеров у списка */
+    padding: 0; /* Без внутренних отступов */
+    margin: 20px 0; /* Отступ сверху и снизу */
+}
+
+.footer-nav ul li {
+    display: inline-block; /* Элементы меню в одну строку */
+    margin: 0 10px; /* Отступы слева и справа */
+}
+
+.footer-nav ul li a {
+    color: #f5e9d9; /* Светлый цвет для ссылок */
+    text-decoration: none; /* Без подчеркивания */
+    font-size: 0.9em; /* Размер шрифта на 10% меньше */
+}
+
+.footer-nav ul li a:hover {
+    text-decoration: underline; /* Подчеркивание при наведении */
+    color: #ffffff; /* Белый цвет при наведении */
+}
+
+.social_links {
+    margin: 20px 0; /* Отступ сверху и снизу */
+}
+
+.social_links a {
+    color: #ff9966; /* Оранжевый цвет для ссылок */
+    text-decoration: none; /* Без подчеркивания */
+    font-weight: bold; /* Жирный текст */
+    margin: 0 10px; /* Отступы слева и справа */
+}
+
+.social_links a:hover {
+    text-decoration: underline; /* Подчеркивание при наведении */
+    color: #ffd8b4; /* Персиковый цвет при наведении */
+}
+
+.back-to-top {
+    margin-top: 20px; /* Отступ сверху */
+}
+
+.back-to-top a {
+    display: inline-block; /* Блочно-строчный элемент */
+    padding: 10px 20px; /* Внутренние отступы */
+    background-color: #ff9966; /* Оранжевый фон */
+    color: #6d2c46; /* Темно-бордовый текст */
+    text-decoration: none; /* Без подчеркивания */
+    font-weight: bold; /* Жирный текст */
+}
+
+.back-to-top a:hover {
+    background-color: #ffd8b4; /* Персиковый фон при наведении */
+} 

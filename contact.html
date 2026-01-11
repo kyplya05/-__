@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Контакты и связь | Портфолио Резникова А.А.</title>
+    <link rel="stylesheet" href="style_contact.css">
+</head>
+<body id="top"> <!-- id="top" делает так, чтобы кнопка "Наверх" работала -->
+
+    <!--ШАПКА САЙТА-->
+    <header>
+        <!-- Контейнер для центрирования содержимого и ограничения ширины -->
+        <div class="container">
+            <h1><img src="images/аватарка.jpg" width="200" alt="Аватарка Резниковой Анны"/></h1> 
+
+            <h1>Резникова Анна</h1>
+            
+            <p class="slogan">
+                Сначала смысл, потом — реализация | Веб-разработчик с <em>гуманитарным</em> бэкграундом
+            </p>
+            <!--ЛИНИЯ ПОД СЛОГАНОМ-->
+            <hr class="line_1">
+            
+            <!--МЕНЮ-->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="projects.html">Проекты</a></li>
+                    <li><a href="journey.html">Путь</a></li>
+                    <li><a href="skills.html">Навыки</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+
+                <!--ЛИНИЯ ПОД МЕНЮ-->
+                <hr class="line_2">
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Основной контейнер для контента страницы -->
+    <div class="container">
+        <!--ОСНОВНОЕ СОДЕРЖАНИЕ СТРАНИЦЫ-->
+        <main>
+            <div class="left-column">
+                <!--Секция формы обратной связи-->
+                <section class="section contact-form-section">
+                    <h2>Форма обратной связи</h2>
+                    <p>Я открыта для профессиональных предложений, вопросов о моих проектах или просто интересного общения на стыке технологий и гуманитарных наук.</p>
+                    
+                    <!--Форма для отправки сообщения-->
+                    <form class="contact-form" action="#" method="POST">
+                        <!--Поле для ввода имени-->
+                        <div>
+                            <label for="name">Имя:</label>
+                            <input type="text" id="name" name="name" required placeholder="Ваше имя">
+                        </div>
+                        
+                        <!--Поле для ввода email-->
+                        <div>
+                            <label for="email">Электронная почта:</label>
+                            <input type="email" id="email" name="email" required placeholder="ваш.email@example.com">
+                        </div>
+                        
+                        <!--Выпадающий список выбора типа запроса-->
+                        <div>
+                            <label for="request-type">Тип запроса:</label>
+                            <select id="request-type" name="request-type" required>
+                                <option value="" disabled selected>Выберите тип запроса</option>
+                                <option value="internship">Стажировка</option>
+                                <option value="collaboration">Сотрудничество</option>
+                                <option value="question">Вопрос</option>
+                            </select>
+                        </div>
+                        
+                        <!--Текстовое поле для сообщения-->
+                        <div>
+                            <label for="message">Текст сообщения:</label>
+                            <textarea id="message" name="message" required placeholder="Опишите ваш запрос, предложение или вопрос..."></textarea>
+                        </div>
+                        
+                        <!--Кнопка отправки формы-->
+                        <button type="submit" class="btn-submit">Отправить сообщение</button>
+                    </form>
+                    <!--Примечание о времени ответа-->
+                    <p class="note">Отвечаю на сообщения в течение 1-2 рабочих дней. Для срочных вопросов лучше написать в Telegram.</p>
+                </section>
+                
+                <!--Секция предложений о сотрудничестве-->
+                <section class="section work-together">
+                    <h2>Давайте работать вместе</h2>
+                    
+                    <!--Блок "Стажировка"-->
+                    <div class="work-item">
+                        <h3>Стажировка</h3>
+                        <p>Ищу возможности для стажировки в IT-компаниях, EdTech-проектах или на позициях, связанных с анализом данных и веб-разработкой. Особенно интересны проекты на стыке технологий и гуманитарных наук.</p>
+                        <span class="availability">Доступна для стажировки с июня 2025</span>
+                    </div>
+                    
+                    <!--Блок "Сотрудничество"-->
+                    <div class="work-item">
+                        <h3>Сотрудничество в проектах</h3>
+                        <p>Заинтересована в совместных проектах, где можно применить мой гибридный профиль: создание интерактивных образовательных платформ, разработка баз данных для гуманитарных исследований, анализ текстовых данных, цифровизация культурного наследия.</p>
+                    </div>
+                    
+                    <!--Блок "Нетворкинг"-->
+                    <div class="work-item">
+                        <h3>Нетворкинг</h3>
+                        <p>Всегда рада познакомиться с профессионалами из IT, EdTech, digital humanities, лингвистики и филологии. Готова к обмену опытом, обсуждению интересных проектов и совместному поиску решений сложных задач.</p>
+                    </div>
+                </section>
+            </div>
+            
+            <!--Правая колонка - контактная информация и дополнительные сведения-->
+            <div class="right-column">
+
+                <!--Секция с контактной информацией-->
+                <section class="section contact-info-section">
+                    <h2>Прямые контакты</h2>
+                    <p>Со мной можно связаться через следующие каналы:</p>
+                    
+                    <!--Контейнер для контактных данных-->
+                    <div class="contact-info">
+                        <!--Контактный элемент: основная почта-->
+                        <div class="contact-item">
+                            <div class="icon">✉️</div>
+                            <div>
+                                <h3>Основная электронная почта</h3>
+                                <p>anna.reznikova.005@mail.ru</p>
+                                <p>Для профессиональных предложений и сотрудничества</p>
+                            </div>
+                        </div>
+                        
+                        <!--Контактный элемент: академическая почта-->
+                        <div class="contact-item">
+                            <div class="icon">📧</div>
+                            <div>
+                                <h3>Для академических вопросов</h3>
+                                <p>1132230121@rudn.ru</p>
+                                <p>Для вопросов, связанных с учебой и академическими проектами</p>
+                            </div>
+                        </div>
+                        
+                        <!--Контактный элемент: почта для проектов-->
+                        <div class="contact-item">
+                            <div class="icon">🤝</div>
+                            <div>
+                                <h3>Для проектных предложений</h3>
+                                <p>anna.reznikova.05@gmail.com</p>
+                                <p>Для обсуждения совместных проектов и инициатив</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!--Выделенный блок с предпочтительным способом связи-->
+                    <div class="highlight">
+                        <p><strong>Предпочтительный способ связи:</strong> для быстрого ответа лучше писать в Telegram. На почту отвечаю в течение 1-2 рабочих дней.</p>
+                    </div>
+                    
+                    <!--Ссылки на социальные сети-->
+                    <h3>Социальные сети и профили</h3>
+                    <div class="social-links">
+                        <a href="https://vk.com/reznikova005" target="_blank" class="social-link">VK</a>
+                        <a href="https://t.me/kiko_1_3" target="_blank" class="social-link">Telegram</a>
+                    </div>
+                </section>
+                
+                <!--Секция с информацией о графике и доступности-->
+                <section class="section">
+                    <h2>График и доступность</h2>
+                    <div class="contact-info">
+                        <!--Элемент с учебным временем-->
+                        <div class="contact-item">
+                            <div class="icon">🕒</div>
+                            <div>
+                                <h3>Учебное время</h3>
+                                <p>Пн-Пт: занятия в РУДН</p>
+                                <p>Вечернее время: работа над проектами</p>
+                            </div>
+                        </div>
+                        
+                        <!--Элемент с лучшим временем для связи-->
+                        <div class="contact-item">
+                            <div class="icon">📅</div>
+                            <div>
+                                <h3>Лучшее время для связи</h3>
+                                <p>Будни: 18:00 - 22:00</p>
+                                <p>Выходные: 10:00 - 20:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!--Секция с информацией о местоположении-->
+                <section class="section">
+                    <h2>Мое местоположение</h2>
+                    <p>📍 Москва, Россия</p>
+                    <p>Готова к удаленной работе и сотрудничеству с командами из любого города.</p>
+                    <p class="note">Открыта к переезду для интересных проектов и стажировок.</p>
+                </section>
+            </div>
+        </main>
+        
+        <!--Нижний колонтитул-->
+        <footer>
+            <hr class="line_2">
+            <!--Информация об авторских правах-->
+            <p class="copyright">&copy; 2026 Резникова Анна. Все права защищены.</p>
+            
+            <!--Навигация в нижнем колонтитуле-->
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="projects.html">Проекты</a></li>
+                    <li><a href="journey.html">Путь</a></li>
+                    <li><a href="skills.html">Навыки</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <!--Ссылки на социальные сети в нижнем колонтитуле-->
+            <div class="social_links">
+                <a href="https://vk.com/reznikova005" target="_blank">VK</a> | 
+                <a href="https://t.me/kiko_1_3" target="_blank">Telegram</a>
+            </div>
+            
+            <!--Ссылка для быстрого возврата к началу страницы-->
+            <div class="back-to-top">
+                <a href="#top">↑ Наверх</a>
+            </div>
+        </footer>
+    </div>
+    
+</body>
+</html>
